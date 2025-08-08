@@ -1,12 +1,10 @@
 # Laptop Price Predictor
 
-A futuristic Flask web application that predicts laptop prices using machine learning. Features a stunning cyberpunk-inspired UI with animated price predictions.
+A futuristic Flask web application that predicts laptop prices using machine learning.
 
 ## Features
 
 - 🎯 **Machine Learning Prediction**: Uses a pre-trained model to predict laptop prices
-- 🎨 **Futuristic UI**: Purple-black-red gradient design with neon glow effects
-- ✨ **Animated Predictions**: Typewriter-style price reveal with sound effects
 - 📱 **Responsive Design**: Works perfectly on desktop and mobile devices
 - 🎮 **Interactive Elements**: Smooth hover animations and form validation
 - 🔧 **Easy Setup**: Simple installation and configuration
@@ -16,9 +14,8 @@ A futuristic Flask web application that predicts laptop prices using machine lea
 - **Backend**: Flask (Python)
 - **Frontend**: HTML5, CSS3, JavaScript (Vanilla)
 - **Machine Learning**: scikit-learn (pre-trained model)
-- **Styling**: Custom CSS with glassmorphism effects
-- **Fonts**: Orbitron (for tech feel), Poppins (for readability)
-
+- **Styling**: Custom CSS
+  
 ## Installation
 
 1. **Clone or download the project files**
@@ -54,7 +51,7 @@ A futuristic Flask web application that predicts laptop prices using machine lea
    - Touchscreen (checkbox)
    - IPS Display (checkbox)
 
-4. **Click "Predict Price"** to see the animated prediction
+4. **Click "Predict Price"** to see the prediction
 
 ## File Structure
 
@@ -88,25 +85,7 @@ website/
 - **Keyboard Shortcuts**: Ctrl+Enter to submit, Escape to reset
 - **Responsive Design**: Optimized for all screen sizes
 
-### Animation Features
-- **Typing Effect**: Character-by-character price reveal
-- **Sound Effects**: Optional typing sounds (Web Audio API)
-- **Pulse Effects**: Glowing animations during prediction
-- **Smooth Transitions**: Fade-in/out effects for all elements
-
 ## Customization
-
-### Colors
-The color scheme can be modified in `static/style.css`:
-- Primary gradient: `#4b0082` (purple) → `#000000` (black) → `#dc143c` (red)
-- Neon accent: `#ff00ff` (magenta)
-- Secondary accent: `#00ffff` (cyan)
-
-### Animations
-Animation speeds and effects can be adjusted in the CSS file:
-- Typing speed: Modify `typingSpeed` in `script.js`
-- Glow intensity: Adjust opacity values in CSS
-- Transition timing: Modify `transition` properties
 
 ## Troubleshooting
 
