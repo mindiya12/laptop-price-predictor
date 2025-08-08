@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Price Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Laptop Price Predictor</h1>
+            <div class="title-glow"></div>
+        </header>
+
+        <main class="main-content">
+            <form id="predictionForm" class="prediction-form">
+                <div class="form-grid">
+                    <!-- RAM Input -->
+                    <div class="form-group">
+                        <label for="Ram">RAM (GB)</label>
+                        <input type="number" id="Ram" name="Ram" min="1" max="128" step="1" required>
+                    </div>
+
+                    <!-- Weight Input -->
+                    <div class="form-group">
+                        <label for="Weight">Weight (kg)</label>
+                        <input type="number" id="Weight" name="Weight" min="0.5" max="10" step="0.1" required>
+                    </div>
+
+                    <!-- Company Dropdown -->
+                    <div class="form-group">
+                        <label for="Company">Company</label>
+                        <select id="Company" name="Company" required>
+                            <option value="">Select Company</option>
+                            <option value="Acer">Acer</option>
+                            <option value="Apple">Apple</option>
+                            <option value="Asus">Asus</option>
+                            <option value="Dell">Dell</option>
+                            <option value="HP">HP</option>
+                            <option value="Lenovo">Lenovo</option>
+                            <option value="MSI">MSI</option>
+                            <option value="Toshiba">Toshiba</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Type Name Dropdown -->
+                    <div class="form-group">
+                        <label for="TypeName">Type Name</label>
+                        <select id="TypeName" name="TypeName" required>
+                            <option value="">Select Type</option>
+                            <option value="2 in 1 Convertible">2 in 1 Convertible</option>
+                            <option value="Gaming">Gaming</option>
+                            <option value="Netbook">Netbook</option>
+                            <option value="Notebook">Notebook</option>
+                            <option value="Ultrabook">Ultrabook</option>
+                            <option value="Workstation">Workstation</option>
+                        </select>
+                    </div>
+
+                    <!-- Operating System Dropdown -->
+                    <div class="form-group">
+                        <label for="OpSys">Operating System</label>
+                        <select id="OpSys" name="OpSys" required>
+                            <option value="">Select OS</option>
+                            <option value="Linux">Linux</option>
+                            <option value="Mac">Mac</option>
+                            <option value="Windows">Windows</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- CPU Dropdown -->
+                    <div class="form-group">
+                        <label for="Cpu">CPU</label>
+                        <select id="Cpu" name="Cpu" required>
+                            <option value="">Select CPU</option>
+                            <option value="AMD">AMD</option>
+                            <option value="Intel Core i3">Intel Core i3</option>
+                            <option value="Intel Core i5">Intel Core i5</option>
+                            <option value="Intel Core i7">Intel Core i7</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- GPU Dropdown -->
+                    <div class="form-group">
+                        <label for="Gpu">GPU</label>
+                        <select id="Gpu" name="Gpu" required>
+                            <option value="">Select GPU</option>
+                            <option value="AMD">AMD</option>
+                            <option value="Intel">Intel</option>
+                            <option value="Nvidia">Nvidia</option>
+                        </select>
+                    </div>
+
+                    <!-- Checkboxes -->
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="Touchscreen" name="Touchscreen">
+                            <label for="Touchscreen">Touchscreen</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="IPS" name="IPS">
+                            <label for="IPS">IPS Display</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="predict-btn">
+                    <span class="btn-text">Predict Price</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </form>
+
+            <!-- Prediction Result -->
+            <div id="resultContainer" class="result-container hidden">
+                <div class="result-box">
+                    <h3 class="result-title">Predicted Price</h3>
+                    <div class="price-display">
+                        <span id="predictedPrice" class="price-text"></span>
+                    </div>
+                    <div class="result-glow"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html> 
